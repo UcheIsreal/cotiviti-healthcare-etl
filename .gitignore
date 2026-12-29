@@ -1,0 +1,17 @@
+# Python virtual environment & compiled bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Pipeline runtime logs
+logs/
+
+# Raw & archived healthcare data drops (never commit PHI/vendor feeds to Git)
+data/raw/
+data/archive/
+
+# Local secrets & OS/editor clutter
+.env
+.vscode/
+.DS_Store
+Thumbs.db
